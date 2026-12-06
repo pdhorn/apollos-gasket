@@ -35,6 +35,6 @@
     ]
   },
   "devDependencies": {
-    "yarn-audit-fix": "^10.1.1"
+    "yarn-audit-fix": "^11.1.0"
   }
 }
